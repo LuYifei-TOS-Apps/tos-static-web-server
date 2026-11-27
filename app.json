@@ -1,0 +1,26 @@
+{
+  "id": "static-web-server",
+  "recipe": "sws-v1",
+  "version": "2.44.3.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-static-web-server#readme",
+  "official": "https://static-web-server.net/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Static Web Server",
+      "auth": "Static Web Server contributors",
+      "descript": "Serve HTML, CSS and other read-only website files from your NAS.",
+      "important": "Add index.html to the application data directory. Visitors who can reach port 19164 can read published files.",
+      "release_note": "Initial TOS package for Static Web Server 2.44.3."
+    },
+    "zh-cn": {
+      "name": "Static Web Server",
+      "auth": "Static Web Server 贡献者",
+      "descript": "从 NAS 发布 HTML、CSS 和其他只读网站文件。",
+      "important": "将 index.html 放在应用数据目录。能访问 19164 端口的访客可读取已发布的文件。",
+      "release_note": "Static Web Server 2.44.3 的首个 TOS 安装包。"
+    }
+  }
+}
